@@ -6,7 +6,7 @@ const forbidden = /^(?:\.env(?:\..*)?|\.git|node_modules|docs|fixtures)$/i;
 const expectedHtml = ['account.html', 'create-account.html', 'forgot-password.html', 'index.html', 'login.html', 'privacy.html', 'terms.html'];
 const landingSections = ['home', 'the-app', 'why-luni', 'support', 'plans'];
 const accountPanels = ['account', 'subscription', 'plans', 'checkout', 'help'];
-const expectedPlans = ['trial', 'basic', 'plus', 'complete'];
+const expectedPlans = ['trial', 'basic', 'quarterly', 'complete'];
 
 async function walk(dir, htmlFiles) {
   for (const name of await readdir(dir)) {

@@ -109,7 +109,7 @@ function initCheckout(root = document) {
         node.textContent = t('checkout.chooseFirst') || 'Choose a plan first';
       });
       if (subtitleNode) {
-        subtitleNode.textContent = t('checkout.chooseHint') || 'Select Trial, Basic, Plus, or Complete in Plans.';
+        subtitleNode.textContent = t('checkout.chooseHint') || 'Choose a plan to continue.';
       }
       if (periodNode) periodNode.textContent = '—';
       if (totalNode) totalNode.textContent = '—';
@@ -174,8 +174,8 @@ function initCheckout(root = document) {
 
   const onPlanSelect = (event) => {
     const trigger = event.currentTarget;
-    const rawId = trigger.getAttribute('data-select-plan') || 'plus';
-    const planId = normalizePlanId(rawId) || 'plus';
+    const rawId = trigger.getAttribute('data-select-plan') || 'quarterly';
+    const planId = normalizePlanId(rawId) || 'quarterly';
     event.preventDefault();
     applyPlan(planId);
 

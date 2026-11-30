@@ -97,9 +97,9 @@
             <label class="field-group">
               <span>Selected plan</span>
               <select name="plan_code" class="text-input" data-account-plan-select>
-                <option value="trial">Trial — €0.50</option>
+                <option value="trial">Trial — €0</option>
                 <option value="basic">Basic — €7</option>
-                <option value="plus" selected>Plus — €25</option>
+                <option value="quarterly" selected>3 Months — €15</option>
                 <option value="complete">Complete — €55</option>
               </select>
             </label>
@@ -127,7 +127,7 @@
       >
         <div class="panel-intro">
           <h2 data-i18n="account.plans.heading">Choose a plan</h2>
-          <p class="muted" data-i18n="account.plans.description">Select Trial, Basic, Plus, or Complete to continue.</p>
+          <p class="muted" data-i18n="account.plans.description">Choose a plan to continue.</p>
         </div>
         <div class="plans-grid account-plans-grid" data-plans-root>
           {{#each plans}}
@@ -229,7 +229,7 @@
               <span class="checkout-plan-mark" aria-hidden="true"></span>
               <div class="checkout-plan-info">
                 <p class="checkout-plan-name" data-selected-plan data-i18n="checkout.chooseFirst">Choose a plan first</p>
-                <p class="checkout-plan-sub" data-plan-prompt data-i18n="account.checkout.prompt">Pick Trial, Basic, Plus, or Complete in Plans to review your order summary.</p>
+                <p class="checkout-plan-sub" data-plan-prompt data-i18n="account.checkout.prompt">Choose a plan to review your order summary.</p>
               </div>
             </div>
             <button class="change-plan-link" type="button" data-goto-tab="plans" data-i18n="checkout.changePlan">Change plan</button>

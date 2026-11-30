@@ -13,9 +13,9 @@ function initPortalSdkBridge() {
   var siteConfigPromise = sdk.getSiteConfig();
   sdkFactory.bindPageBoot(siteConfigPromise);
   var LUNI_DEFAULT_PLANS = [
-    { plan_code: 'trial', name: 'Trial', price_minor: 50 },
+    { plan_code: 'trial', name: 'Trial', price_minor: 0 },
     { plan_code: 'basic', name: 'Basic', price_minor: 700 },
-    { plan_code: 'plus', name: 'Plus', price_minor: 2500 },
+    { plan_code: 'quarterly', name: '3 Months', price_minor: 1500 },
     { plan_code: 'complete', name: 'Complete', price_minor: 5500 }
   ];
   var cachedPlans = LUNI_DEFAULT_PLANS.slice();
@@ -251,7 +251,7 @@ function initPortalSdkBridge() {
       }
 
       var checkedRadio = checkoutRoot.querySelector('input[name="checkout-plan"]:checked');
-      var plan = findLuniPlan(checkedRadio ? checkedRadio.value : 'plus');
+      var plan = findLuniPlan(checkedRadio ? checkedRadio.value : 'quarterly');
       var source = intent === 'register' ? 'plan_dialog_register' : 'plan_dialog_wishlist';
       var meta = {
         intent: intent,
@@ -623,7 +623,7 @@ function initPortalSdkBridge() {
             var chkBtn = accCheckoutForm.querySelector('button[type="submit"]');
             accCheckoutForm.addEventListener('submit', function (ev) {
               ev.preventDefault();
-              var chosenPlan = (planSelect && planSelect.value) || 'plus';
+              var chosenPlan = (planSelect && planSelect.value) || 'quarterly';
               var returnUrl = new URL('./account.html', window.location.href).href;
               var cancelUrl = new URL('./account.html?status=cancelled', window.location.href).href;
               setStatus(chkStatus, uiMsg().loading, 'loading', { scroll: false });
