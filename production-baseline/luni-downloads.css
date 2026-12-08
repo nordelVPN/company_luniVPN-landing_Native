@@ -1,0 +1,285 @@
+.luni-downloads {
+  --luni-ink: #292e1b;
+  --luni-muted: #535b39;
+  --luni-accent: #4d602a;
+  --luni-panel: #f8f5e8;
+  --luni-card: #fff;
+  --luni-line: #d8dcc2;
+  --luni-art: #e6e9ce;
+  --luni-button: #4d602a;
+  box-sizing: border-box;
+  width: min(1200px, calc(100% - 32px));
+  margin: clamp(2.5rem, 7vw, 6rem) auto;
+  padding: clamp(1.15rem, 3vw, 2.75rem);
+  border: 1px solid var(--luni-line);
+  border-radius: 28px;
+  background: var(--luni-panel);
+  color: var(--luni-ink);
+}
+
+:root[data-theme="dark"] .luni-downloads {
+  --luni-ink: #f9f6e8;
+  --luni-muted: #d4d8bc;
+  --luni-accent: #c3d391;
+  --luni-panel: #262b1e;
+  --luni-card: #303726;
+  --luni-line: #596348;
+  --luni-art: #3f492e;
+  --luni-button: #566a31;
+}
+
+.luni-downloads__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 3rem);
+  align-items: center;
+  margin-bottom: clamp(1.4rem, 4vw, 2.7rem);
+}
+
+.luni-downloads .luni-downloads__eyebrow {
+  margin: 0 0 .75rem;
+  color: var(--luni-accent);
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .16em;
+}
+
+.luni-downloads h2 {
+  margin: 0;
+  color: var(--luni-ink);
+  font-size: clamp(2.15rem, 4.65vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+}
+
+.luni-downloads h2 em {
+  display: block;
+  color: var(--luni-accent);
+  font-style: normal;
+}
+
+.luni-downloads__lead {
+  max-width: 39ch;
+  margin: 1rem 0 0;
+  color: var(--luni-muted);
+  font-size: clamp(.95rem, 1.5vw, 1.1rem);
+  line-height: 1.55;
+}
+
+.luni-downloads__hero-art,
+.luni-downloads__art {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 16px;
+  background: radial-gradient(ellipse at 70% 22%, #b3c27488, transparent 64%), var(--luni-art);
+}
+
+.luni-downloads__hero-art {
+  aspect-ratio: 1.8;
+  width: 100%;
+  max-height: 300px;
+}
+
+.luni-downloads__hero-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: clamp(.5rem, 3vw, 1.5rem);
+  box-sizing: border-box;
+  object-fit: contain;
+}
+
+.luni-downloads__hero-art::before,
+.luni-downloads__art::before {
+  position: absolute;
+  inset: auto -12% 0;
+  height: 80%;
+  content: "";
+  background: linear-gradient(138deg, #c5cd8540, #7f944854);
+  border-radius: 48% 55% 0 0;
+  transform: rotate(-8deg);
+}
+
+.luni-device {
+  position: absolute;
+  display: flex;
+  box-sizing: border-box;
+  padding: 3px;
+  border: 1px solid #7b8660;
+  border-radius: 7px;
+  background: linear-gradient(145deg, #424d34, #22271b);
+  box-shadow: 0 10px 19px #26291842;
+}
+
+.luni-device__screen {
+  display: grid;
+  box-sizing: border-box;
+  width: 100%;
+  overflow: hidden;
+  place-content: center;
+  justify-items: center;
+  gap: 2px;
+  border-radius: 3px;
+  background: linear-gradient(155deg, #283320, #55653c 78%, #74864d);
+  color: #f8f4dc;
+}
+
+.luni-device__screen i {
+  width: 1.75em;
+  aspect-ratio: 1.35;
+  background: linear-gradient(150deg, #f1f0cf 15%, #d7e49b 53%, #8ca04e 55%);
+  border-radius: 85% 0 85% 0;
+  transform: rotate(-12deg);
+}
+
+.luni-device__screen b {
+  font-size: .78em;
+  line-height: 1;
+  letter-spacing: .05em;
+}
+
+.luni-device--laptop::after {
+  position: absolute;
+  right: -9%;
+  bottom: -7%;
+  left: -9%;
+  height: 9%;
+  border-radius: 2px 2px 48% 48%;
+  background: linear-gradient(#b4bd96, #596348);
+  content: "";
+}
+
+.luni-device--laptop {
+  right: 37%;
+  bottom: 17%;
+  width: 52%;
+  height: 48%;
+  transform: rotate(-6deg);
+}
+
+.luni-device--phone {
+  right: 10%;
+  bottom: 13%;
+  width: 16%;
+  height: 55%;
+  padding: 2px;
+  border-radius: 9px;
+  transform: rotate(8deg);
+}
+
+.luni-downloads__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.luni-downloads__card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: .85rem;
+  border: 1px solid var(--luni-line);
+  border-radius: 16px;
+  background: var(--luni-card);
+}
+
+.luni-downloads__card h3,
+.luni-downloads__extensions h3 {
+  margin: 0;
+  color: var(--luni-ink);
+  font-size: 1.05rem;
+}
+
+.luni-downloads__card p {
+  margin: .25rem 0 .75rem;
+  color: var(--luni-muted);
+  font-size: .82rem;
+  line-height: 1.4;
+}
+
+.luni-downloads__art {
+  min-height: 104px;
+  margin-top: auto;
+  margin-bottom: .75rem;
+  border-radius: 10px;
+}
+
+.luni-downloads__art .luni-device--laptop {
+  right: 16%;
+  bottom: 22%;
+  width: 68%;
+  height: 60%;
+}
+
+.luni-downloads__art .luni-device--phone {
+  right: 36%;
+  bottom: 13%;
+  width: 28%;
+  height: 75%;
+  max-width: 42px;
+  font-size: .7rem;
+}
+
+.luni-downloads a.luni-downloads__action,
+.luni-downloads__extensions a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+  padding: .45rem .6rem;
+  border: 1px solid var(--luni-line);
+  border-radius: 9px;
+  color: var(--luni-ink);
+  text-decoration: none;
+  font-size: .83rem;
+  font-weight: 700;
+  line-height: 1.3;
+  box-sizing: border-box;
+}
+
+.luni-downloads__action span {
+  font-size: .7rem;
+}
+
+.luni-downloads a.luni-downloads__action--primary {
+  border-color: var(--luni-button);
+  background: var(--luni-button);
+  color: #fff;
+}
+
+.luni-downloads a:hover,
+.luni-downloads a:focus-visible {
+  outline: 2px solid var(--luni-accent);
+  outline-offset: 2px;
+}
+
+.luni-downloads__extensions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-top: 1rem;
+}
+
+.luni-downloads__extensions h3 {
+  margin-right: .25rem;
+  font-size: .9rem;
+}
+
+@media (max-width: 1050px) {
+  .luni-downloads__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .luni-downloads__hero { grid-template-columns: minmax(0, 1fr); }
+  .luni-downloads__hero-art { max-width: 520px; }
+  .luni-downloads__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 380px) {
+  .luni-downloads__grid { grid-template-columns: minmax(0, 1fr); }
+  .luni-downloads__extensions h3 { width: 100%; }
+}
