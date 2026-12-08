@@ -1,0 +1,502 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><script>!function(){var t=document.documentElement;t.hasAttribute("data-page-boot")||t.setAttribute("data-page-boot",""),window.setTimeout(function(){t.removeAttribute("data-page-boot");var e=document.querySelector("[data-page-boot-screen]");e&&(e.hidden=!0,e.setAttribute("aria-busy","false"))},8e3)}();</script><style>html[data-page-boot]{--boot-bg:#faf0e5;--boot-fg:#143622;--boot-accent:#6a7849;--boot-font:"DM Sans",Arial,sans-serif;background:var(--boot-bg)}html[data-page-boot] body{background:var(--boot-bg);overflow:hidden}html[data-page-boot] body>:not([data-page-boot-screen]){visibility:hidden}.page-boot{z-index:10000;color:var(--boot-fg);background:var(--boot-bg);flex-direction:column;align-items:center;justify-content:center;gap:28px;margin:0;font-family:var(--boot-font,Arial,sans-serif);display:flex;position:fixed;top:0;right:0;bottom:0;left:0}.page-boot[hidden],html:not([data-page-boot]) .page-boot{display:none!important}.page-boot__brand{letter-spacing:.02em;align-items:center;justify-content:center;gap:12px;font-weight:700;font-size:28px;line-height:1;display:flex}.page-boot__brand .brand,.page-boot__brand .logo,.page-boot__brand a{color:inherit;pointer-events:none;align-items:center;gap:12px;text-decoration:none;display:flex;position:static!important}.page-boot__brand .brand-mark,.page-boot__brand svg{width:64px;height:auto;display:block}.page-boot__brand .brand-x{width:84px}.page-boot__brand img{height:52px!important;width:auto!important;max-width:240px;display:block}.page-boot__spinner{border-radius:50%;border:3px solid var(--boot-accent);border-right-color:transparent;width:28px;height:28px;animation:page-boot-spin.75s linear infinite}@keyframes page-boot-spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.page-boot__spinner{opacity:.72;border-right-color:var(--boot-accent);animation:none}}</style><meta name=description data-i18n-content=account.description content="Manage your profile, subscription, plans, security, and help in your LuniVPN account."><meta name=robots content=noindex,nofollow><title data-i18n=account.title>Your account — LuniVPN</title><style>[data-auth-gate][hidden]{display:none!important}[data-auth-gate]:not([hidden]){animation:auth-gate-reveal.16s ease-out}[data-auth-gate-loader][hidden],[data-auth-gate]:not([hidden])+[data-auth-gate-loader]{display:none!important}.auth-gate-loader{box-sizing:border-box;align-content:start;gap:1.5rem;min-height:72vh;max-width:1280px;width:100%;margin:0 auto;padding:clamp(2.25rem,4vw,3.5rem) clamp(1rem,4vw,2.5rem);display:grid}.auth-gate-loader__top{align-items:center;gap:.75rem;display:flex}.auth-gate-loader__spinner{border-radius:50%;border:2.5px solid color-mix(in srgb,currentColor 20%,transparent);border-top-color:currentcolor;flex-shrink:0;width:20px;height:20px;animation:auth-gate-spin.75s linear infinite}.auth-gate-loader__grid{grid-template-columns:220px minmax(0,1fr);gap:2rem;align-items:start;display:grid}.auth-gate-loader__card,.auth-gate-loader__sidebar{background:color-mix(in srgb,currentColor 4%,transparent);border-radius:16px;border:1px solid color-mix(in srgb,currentColor 14%,transparent);gap:.85rem;padding:1.25rem;display:grid}.auth-gate-loader__main{gap:1.25rem;display:grid}.auth-gate-loader__bar{background:color-mix(in srgb,currentColor 12%,transparent);border-radius:8px;height:14px;animation:auth-gate-pulse 1.3s ease-in-out infinite}.auth-gate-loader__bar--title{height:24px;width:42%}.auth-gate-loader__bar--wide{width:85%}.auth-gate-loader__bar--mid{width:62%}.auth-gate-loader__bar--btn{border-radius:999px;height:38px;width:160px;margin-top:.25rem}@keyframes auth-gate-spin{to{transform:rotate(360deg)}}@keyframes auth-gate-pulse{0%,to{opacity:.45}50%{opacity:.9}}@keyframes auth-gate-reveal{0%{opacity:0}to{opacity:1}}@media (max-width:900px){.auth-gate-loader__grid{grid-template-columns:1fr}}@media (prefers-reduced-motion:reduce){.auth-gate-loader__bar,.auth-gate-loader__spinner,[data-auth-gate]:not([hidden]){animation:none}}</style><script>!function(){try{if(window.__VPN_PORTAL_CONFIG__&&"demo"===window.__VPN_PORTAL_CONFIG__.mode)return;window.localStorage.getItem("luni-vpn-portal:token")||window.location.replace("./login.html")}catch(o){window.location.replace("./login.html")}}();</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-4N33FKBNLK"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-4N33FKBNLK");</script><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel=stylesheet><link href=/assets/account.f2aae881.css rel=stylesheet><link rel="icon" href="/favicon.ico" sizes="any"></head><body class=page-account>
+  <div class=page-boot data-page-boot-screen role=status aria-live=polite aria-busy=true aria-label=Loading><div class=page-boot__brand aria-hidden=true><a class=brand href=./index.html#home aria-label="LuniVPN home" data-i18n-aria-label=nav.home>
+  <picture class=brand-mark-pic aria-hidden=true>
+    <source srcset=/assets/luni-mark.a36a064a.webp type=image/webp>
+    <img src=/assets/luni-mark.99ba4d85.png alt width=96 height=52 decoding=async>
+  </picture>
+  <span class=brand-wordmark>Luni<span class=brand-vpn>VPN</span></span>
+</a>
+</div><span class=page-boot__spinner aria-hidden=true></span></div>
+  <a class=skip-link href=#main-content data-i18n=skip>Skip to content</a>
+  <div class=page-shell data-page-shell>
+    <header class=site-header data-nav-root>
+      <div class="container header-inner">
+        <a class=brand href=./index.html#home aria-label="LuniVPN home" data-i18n-aria-label=nav.home>
+          <picture class=brand-mark-pic aria-hidden=true>
+            <source srcset=/assets/luni-mark.a36a064a.webp type=image/webp>
+            <img src=/assets/luni-mark.99ba4d85.png alt width=96 height=52 decoding=async>
+          </picture>
+          <span class=brand-wordmark>Luni<span class=brand-vpn>VPN</span></span>
+        </a>
+        <button class=menu-toggle type=button aria-expanded=false aria-controls=site-nav aria-label="Open menu" data-i18n-aria-label=nav.open data-nav-toggle>
+          <span aria-hidden=true>☰</span>
+        </button>
+        <nav id=site-nav class=site-nav aria-label="Main navigation" data-i18n-aria-label=nav.main data-nav-panel>
+          <div class=site-nav-links>
+              <a href=./index.html#the-app data-nav-link=the-app data-i18n=nav.the-app>The app</a>
+              <a href=./index.html#why-luni data-nav-link=why-luni data-i18n=nav.why-luni>Why Luni</a>
+              <a href=./index.html#support data-nav-link=support data-i18n=nav.support>Support</a>
+            <a href=./login.html data-account-link data-auth-only hidden aria-current=page data-i18n=nav.account>Your account</a>
+            <a href=./login.html data-guest-only data-i18n=nav.login>Log in</a>
+            <a href=./create-account.html data-guest-only data-i18n=nav.createAccount>Create account</a>
+            <a href=./forgot-password.html data-guest-only data-i18n=nav.forgotPassword>Forgot password</a>
+          </div>
+          <div class=site-nav-actions>
+            <label class=language>
+              <span class=sr-only data-i18n=language.label>Language</span>
+              <select class=language-select data-language-select aria-label=Language data-i18n-aria-label=language.label>
+                <option value=en>EN</option>
+                <option value=ru>RU</option>
+              </select>
+            </label>
+            <button class="button button-outline button-small" type=button data-wishlist-open data-i18n=nav.wishlist>
+              Join the wishlist
+            </button>
+            <a class="button button-small" href=./index.html#plans data-nav-link=plans>
+              <span data-i18n=nav.cta>Get Luni</span> <span aria-hidden=true>↗</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main id=main-content hidden data-auth-gate><section class="landing-section account-page wave-host" data-account-app data-wave-root data-wave-phase=1.6>
+  <canvas class="wave-canvas section-wave-canvas" aria-hidden=true data-wave-canvas></canvas>
+  <div class=container>
+  <div class=account-page-head>
+    <div>
+      <h1 data-i18n=account.introTitle>Your account.</h1>
+      <p class=section-lead data-i18n=account.introDescription>Manage your profile, subscription, and security.</p>
+    </div>
+    <div class=account-session-bar hidden data-account-session-bar>
+      <span class=session-badge data-session-user>—</span>
+      <button class="button button-outline button-small" type=button data-demo-signout data-i18n=account.signOut>Sign out</button>
+    </div>
+  </div>
+
+  <div class=account-grid data-account-portal>
+    <nav class=account-nav aria-label="Account sections" data-i18n-aria-label=account.sectionsLabel role=tablist>
+        <button id=tab-account class=account-tab type=button role=tab aria-selected=true tabindex=0 aria-controls=panel-account data-account-tab=account data-tab=account>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round aria-hidden=true><circle cx=12 cy=8 r=4 /><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
+</span>
+          <span data-i18n=account.tabs.account>Account</span>
+        </button>
+        <button id=tab-subscription class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-subscription data-account-tab=subscription data-tab=subscription>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round aria-hidden=true><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" fill=#98A472 fill-opacity=0.25 /><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>
+</span>
+          <span data-i18n=account.tabs.subscription>Subscription</span>
+        </button>
+        <button id=tab-plans class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-plans data-account-tab=plans data-tab=plans>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><path d="M8 31c2-12 10-21 24-23-2 12-11 21-24 23Z" fill=#98A472 fill-opacity=0.35 stroke=#6A7849 stroke-width=2 stroke-linejoin=round /><path d="M8 31c6-6 12-11 19-15" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><path d="M16 25c2-4 5-7 9-9" stroke=#7D8F59 stroke-width=1.6 stroke-linecap=round /></svg>
+</span>
+          <span data-i18n=account.tabs.plans>Plans</span>
+        </button>
+        <button id=tab-vpn-access class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-vpn-access data-account-tab=vpn-access data-tab=vpn-access>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><circle cx=20 cy=20 r=14 fill=#98A472 fill-opacity=0.3 stroke=#6A7849 stroke-width=2 /><path d="M6.5 20h27" stroke=#6A7849 stroke-width=1.8 /><path d="M20 6a20 20 0 0 1 5.5 14A20 20 0 0 1 20 34a20 20 0 0 1-5.5-14A20 20 0 0 1 20 6Z" stroke=#6A7849 stroke-width=1.8 /></svg>
+</span>
+          <span>VPN & Servers</span>
+        </button>
+        <button id=tab-devices class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-devices data-account-tab=devices data-tab=devices>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=4 y=8 width=21 height=15 rx=2.5 fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 /><path d="M2.5 27h23" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><rect x=25.5 y=13.5 width=10.5 height=18.5 rx=2.5 fill=#FAF0E5 stroke=#6A7849 stroke-width=2 /><path d="M29.5 28h2.5" stroke=#6A7849 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+          <span>Devices</span>
+        </button>
+        <button id=tab-checkout class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-checkout data-account-tab=checkout data-tab=checkout data-billing-ui hidden>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=5 y=9 width=30 height=22 rx=4 fill=#98A472 fill-opacity=0.3 stroke=#6A7849 stroke-width=2 /><path d="M5 16.5h30" stroke=#6A7849 stroke-width=2 /><path d="M11 24h7" stroke=#6A7849 stroke-width=2 stroke-linecap=round /></svg>
+</span>
+          <span data-i18n=account.tabs.checkout>Checkout</span>
+        </button>
+        <button id=tab-security class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-security data-account-tab=security data-tab=security>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><path d="M20 5 8 10v9c0 8.2 5.2 13.5 12 16 6.8-2.5 12-7.8 12-16v-9L20 5Z" fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 stroke-linejoin=round /><rect x=15 y=18.5 width=10 height=8 rx=2 fill=#7D8F59 stroke=#143622 stroke-width=1.5 /><path d="M17.2 18.5v-2.3a2.8 2.8 0 0 1 5.6 0v2.3" stroke=#143622 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+          <span>Security</span>
+        </button>
+        <button id=tab-help class=account-tab type=button role=tab aria-selected=false tabindex=-1 aria-controls=panel-help data-account-tab=help data-tab=help>
+          <span class=account-tab-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round aria-hidden=true><circle cx=12 cy=12 r=9 /><path d="M9.5 9.5a2.5 2.5 0 1 1 4.2 1.8c-.7.6-1.7 1.1-1.7 2.2"/><circle cx=12 cy=17 r=.8 fill=currentColor /></svg>
+</span>
+          <span data-i18n=account.tabs.help>Help</span>
+        </button>
+    </nav>
+
+    <div class=account-content>
+      <div class=portal-status role=status aria-live=polite data-portal-status hidden></div>
+
+      <section id=panel-account class=account-tab-panel role=tabpanel aria-labelledby=tab-account data-account-panel=account data-panel=account>
+        <div class="panel profile-card">
+          <div class=avatar aria-hidden=true><svg class=ui-icon viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.6 stroke-linecap=round stroke-linejoin=round aria-hidden=true><circle cx=12 cy=8 r=4 /><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg>
+</div>
+          <div>
+            <p class=eyebrow data-i18n=account.profile.eyebrow>PROFILE</p>
+            <h2 data-profile-name>—</h2>
+            <p data-profile-email>—</p>
+          </div>
+        </div>
+
+        <form class="panel account-form" data-profile-form>
+          <h3 data-i18n=account.profile.settings>Profile settings</h3>
+          <div class=field-grid>
+            <div class=field-group>
+              <label for=profile-name-input data-i18n=account.profile.displayName>Display name</label>
+              <input id=profile-name-input class=text-input type=text name=displayName value=— required>
+            </div>
+            <div class=field-group>
+              <label for=profile-email-input data-i18n=account.profile.email>Email</label>
+              <input id=profile-email-input class=text-input type=email name=email value=— required>
+            </div>
+          </div>
+          <div class=actions>
+            <button class="button button-small" type=submit data-i18n=account.profile.save>Save profile</button>
+            <button class="button button-outline button-small" type=button data-goto-tab=subscription data-open-tab=subscription>Manage subscription</button>
+          </div>
+          <div class=portal-status role=status aria-live=polite data-profile-status data-portal-status hidden></div>
+        </form>
+      </section>
+
+      <section id=panel-subscription class=account-tab-panel role=tabpanel aria-labelledby=tab-subscription data-account-panel=subscription data-panel=subscription hidden>
+        <div class=panel>
+          <p class=eyebrow data-i18n=account.sub.eyebrow>SUBSCRIPTION</p>
+          <h2 data-i18n=account.sub.heading>Manage subscription</h2>
+          <dl>
+            <div><dt data-i18n=account.sub.currentPlan>Current plan<dd data-sub-plan>—</div>
+            <div><dt data-i18n=account.sub.billingPeriod>Billing period<dd data-sub-period>—</div>
+            <div><dt data-i18n=account.sub.status>Status<dd data-sub-status>—</div>
+            <div><dt data-i18n=account.sub.renewal>Renewal<dd data-sub-renewal>—</div>
+            <div data-billing-ui hidden><dt data-i18n=account.sub.paymentMethod>Payment method<dd data-i18n=account.sub.notConnected>—</div>
+          </dl>
+          <section data-account-promo aria-labelledby=account-promo-heading hidden></section>
+          <form data-account-checkout-form hidden novalidate style="display:grid;gap:.75rem;margin:.75rem 0">
+            <div class=portal-status data-account-checkout-status data-portal-status hidden role=status aria-live=polite></div>
+            <label class=field-group>
+              <span>Selected plan</span>
+              <select name=plan_code class=text-input data-account-plan-select>
+                <option value=trial>Trial — €0</option>
+                <option value=basic>Basic — €7</option>
+                <option value=quarterly selected>3 Months — €15</option>
+                <option value=complete>Complete — €55</option>
+              </select>
+            </label>
+            <div class=payment-providers data-payment-providers></div>
+            <button class=button type=submit>Continue to payment</button>
+          </form>
+          <div class="actions subscription-actions">
+            <button class="button button-small" type=button data-goto-tab=plans data-open-tab=plans data-i18n=account.sub.changePlan>Change plan</button>
+            <button class="button button-outline button-small" type=button data-sub-toggle-pause data-billing-ui hidden data-i18n=account.sub.pause>Pause</button>
+            <button class="button button-outline button-small" type=button data-sub-cancel data-billing-ui hidden data-i18n=account.sub.cancel>Cancel</button>
+            <button class="button button-outline button-small" type=button data-goto-tab=checkout data-billing-ui hidden data-i18n=account.sub.openCheckout>Open checkout</button>
+          </div>
+          <p class=muted role=status aria-live=polite data-sub-message></p>
+        </div>
+      </section>
+
+      <section id=panel-plans class=account-tab-panel role=tabpanel aria-labelledby=tab-plans data-account-panel=plans data-panel=plans hidden>
+        <div class=panel-intro>
+          <h2 data-i18n=account.plans.heading>Choose a plan</h2>
+          <p class=muted data-i18n=account.plans.description>Choose a plan to continue.</p>
+        </div>
+        <div class="plans-grid account-plans-grid" data-plans-root>
+            <article class=plan-card data-plan-card=trial>
+              <picture class=plan-art aria-hidden=true>
+                <source srcset=/assets/card-wave.11e2c305.webp type=image/webp>
+                <img src=/assets/card-wave.a3f5f5b5.png alt width=530 height=325 loading=lazy decoding=async>
+              </picture>
+              <h3 data-i18n=plans.trial.name>Trial</h3>
+              <p class=plan-subtitle data-i18n=plans.trial.subtitle></p>
+              <p class=plan-price-row>
+                <span class=plan-price>€0</span>
+                <span class=plan-duration data-i18n=plans.trial.durationSlash>/ 7 days</span>
+              </p>
+              <ul>
+                  <li>
+                    <span class=plan-feature-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=4 y=8 width=21 height=15 rx=2.5 fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 /><path d="M2.5 27h23" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><rect x=25.5 y=13.5 width=10.5 height=18.5 rx=2.5 fill=#FAF0E5 stroke=#6A7849 stroke-width=2 /><path d="M29.5 28h2.5" stroke=#6A7849 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+                    <span data-i18n=plans.trial.features.0>5 devices</span>
+                  </li>
+              </ul>
+              <button class=button type=button data-account-select-plan=trial>
+                <span data-i18n=plans.trial.cta>Choose Trial</span> <span aria-hidden=true>↗</span>
+              </button>
+            </article>
+            <article class=plan-card data-plan-card=basic>
+              <picture class=plan-art aria-hidden=true>
+                <source srcset=/assets/card-wave.11e2c305.webp type=image/webp>
+                <img src=/assets/card-wave.a3f5f5b5.png alt width=530 height=325 loading=lazy decoding=async>
+              </picture>
+              <h3 data-i18n=plans.basic.name>Basic</h3>
+              <p class=plan-subtitle data-i18n=plans.basic.subtitle></p>
+              <p class=plan-price-row>
+                <span class=plan-price>€7</span>
+                <span class=plan-duration data-i18n=plans.basic.durationSlash>/ 1 month</span>
+              </p>
+              <ul>
+                  <li>
+                    <span class=plan-feature-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=4 y=8 width=21 height=15 rx=2.5 fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 /><path d="M2.5 27h23" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><rect x=25.5 y=13.5 width=10.5 height=18.5 rx=2.5 fill=#FAF0E5 stroke=#6A7849 stroke-width=2 /><path d="M29.5 28h2.5" stroke=#6A7849 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+                    <span data-i18n=plans.basic.features.0>5 devices</span>
+                  </li>
+              </ul>
+              <button class=button type=button data-account-select-plan=basic>
+                <span data-i18n=plans.basic.cta>Choose Basic</span> <span aria-hidden=true>↗</span>
+              </button>
+            </article>
+            <article class=plan-card data-plan-card=quarterly>
+              <picture class=plan-art aria-hidden=true>
+                <source srcset=/assets/card-wave.11e2c305.webp type=image/webp>
+                <img src=/assets/card-wave.a3f5f5b5.png alt width=530 height=325 loading=lazy decoding=async>
+              </picture>
+              <h3 data-i18n=plans.quarterly.name>3 Months</h3>
+              <p class=plan-subtitle data-i18n=plans.quarterly.subtitle>€5 per month</p>
+              <p class=plan-price-row>
+                <span class=plan-price>€15</span>
+                <span class=plan-duration data-i18n=plans.quarterly.durationSlash>/ 3 months</span>
+              </p>
+              <ul>
+                  <li>
+                    <span class=plan-feature-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=4 y=8 width=21 height=15 rx=2.5 fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 /><path d="M2.5 27h23" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><rect x=25.5 y=13.5 width=10.5 height=18.5 rx=2.5 fill=#FAF0E5 stroke=#6A7849 stroke-width=2 /><path d="M29.5 28h2.5" stroke=#6A7849 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+                    <span data-i18n=plans.quarterly.features.0>5 devices</span>
+                  </li>
+              </ul>
+              <button class=button type=button data-account-select-plan=quarterly>
+                <span data-i18n=plans.quarterly.cta>Choose 3 Months</span> <span aria-hidden=true>↗</span>
+              </button>
+            </article>
+            <article class="plan-card plan-featured" data-plan-card=complete>
+              <picture class=plan-art aria-hidden=true>
+                <source srcset=/assets/card-wave.11e2c305.webp type=image/webp>
+                <img src=/assets/card-wave.a3f5f5b5.png alt width=530 height=325 loading=lazy decoding=async>
+              </picture>
+                <span class=plan-badge><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><path d="M8 31c2-12 10-21 24-23-2 12-11 21-24 23Z" fill=#98A472 fill-opacity=0.35 stroke=#6A7849 stroke-width=2 stroke-linejoin=round /><path d="M8 31c6-6 12-11 19-15" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><path d="M16 25c2-4 5-7 9-9" stroke=#7D8F59 stroke-width=1.6 stroke-linecap=round /></svg>
+ <span data-i18n=plans.bestValue>Best value</span></span>
+              <h3 data-i18n=plans.complete.name>Complete</h3>
+              <p class=plan-subtitle data-i18n=plans.complete.subtitle>€4.58 per month</p>
+              <p class=plan-price-row>
+                <span class=plan-price>€55</span>
+                <span class=plan-duration data-i18n=plans.complete.durationSlash>/ 12 months</span>
+              </p>
+              <ul>
+                  <li>
+                    <span class=plan-feature-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 40 40" fill=none aria-hidden=true><rect x=4 y=8 width=21 height=15 rx=2.5 fill=#98A472 fill-opacity=0.32 stroke=#6A7849 stroke-width=2 /><path d="M2.5 27h23" stroke=#6A7849 stroke-width=2 stroke-linecap=round /><rect x=25.5 y=13.5 width=10.5 height=18.5 rx=2.5 fill=#FAF0E5 stroke=#6A7849 stroke-width=2 /><path d="M29.5 28h2.5" stroke=#6A7849 stroke-width=1.8 stroke-linecap=round /></svg>
+</span>
+                    <span data-i18n=plans.complete.features.0>5 devices</span>
+                  </li>
+              </ul>
+              <button class=button type=button data-account-select-plan=complete>
+                <span data-i18n=plans.complete.cta>Choose Complete</span> <span aria-hidden=true>↗</span>
+              </button>
+            </article>
+        </div>
+      </section>
+
+      <section id=panel-vpn-access class=account-tab-panel role=tabpanel aria-labelledby=tab-vpn-access data-account-panel=vpn-access data-panel=vpn-access data-sdk-vpn-panel hidden>
+        <div class=panel>
+          <p class=eyebrow>VPN ACCESS</p>
+          <h2>VPN Key & Available Servers</h2>
+          <div class=portal-status role=status aria-live=polite data-sdk-status data-portal-status hidden></div>
+          <div class=actions style=margin-bottom:1rem;align-items:center>
+            <code data-sdk-vpn-key>••••••••••••</code>
+            <button class="button button-outline button-small" type=button data-sdk-key-reveal>Show</button>
+            <button class="button button-outline button-small" type=button data-sdk-key-copy>Copy</button>
+          </div>
+          <div style=overflow-x:auto>
+            <table style=width:100%;border-collapse:collapse>
+              <thead><tr><th align=left>Location<th align=left>Status<th align=left>Ping<th align=left>Protocols</thead>
+              <tbody data-sdk-servers><tr><td colspan=4>Loading servers...</tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id=panel-devices class=account-tab-panel role=tabpanel aria-labelledby=tab-devices data-account-panel=devices data-panel=devices hidden>
+        <div class=panel>
+          <p class=eyebrow>DEVICES</p>
+          <h2>Connected Devices (<span data-sdk-devices-count>0 / 5</span>)</h2>
+          <div class=portal-status role=status aria-live=polite data-devices-status data-portal-status hidden></div>
+          <div style=overflow-x:auto>
+            <table style=width:100%;border-collapse:collapse>
+              <thead><tr><th align=left>Device<th align=left>Platform<th align=left>Last Active<th align=left>Action</thead>
+              <tbody data-sdk-devices><tr><td colspan=4>Loading devices...</tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id=panel-checkout class=account-tab-panel role=tabpanel aria-labelledby=tab-checkout data-account-panel=checkout data-panel=checkout data-checkout data-billing-ui hidden>
+        <div class=checkout-grid>
+          <div class="panel checkout-form">
+            <h2 data-i18n=checkout.selectedPlanHeading>Selected plan</h2>
+            <div class=checkout-plan-card>
+              <span class=checkout-plan-mark aria-hidden=true></span>
+              <div class=checkout-plan-info>
+                <p class=checkout-plan-name data-selected-plan data-i18n=checkout.chooseFirst>Choose a plan first</p>
+                <p class=checkout-plan-sub data-plan-prompt data-i18n=account.checkout.prompt>Choose a plan to review your order summary.</p>
+              </div>
+            </div>
+            <button class=change-plan-link type=button data-goto-tab=plans data-i18n=checkout.changePlan>Change plan</button>
+            <div class=checkout-preview aria-label="Payment details" data-i18n-aria-label=checkout.paymentDetailsLabel>
+              <table style=width:100%;border-collapse:collapse>
+                <thead><tr><th align=left>Date<th align=left>Plan<th align=left>Amount<th align=left>Status</thead>
+                <tbody data-sdk-billing><tr><td colspan=4>—</tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class=summary-card aria-labelledby=account-order-summary-title>
+            <h3 id=account-order-summary-title data-i18n=checkout.orderSummary>Order summary</h3>
+            <div class="checkout-plan-card checkout-plan-card-compact">
+              <span class=checkout-plan-mark aria-hidden=true></span>
+              <div class=checkout-plan-info>
+                <p class=checkout-plan-name data-selected-plan data-i18n=checkout.chooseFirst>Choose a plan first</p>
+                <p class=checkout-plan-sub data-i18n=checkout.subscriptionSub>LuniVPN subscription</p>
+              </div>
+            </div>
+            <dl>
+              <div><dt data-i18n=checkout.planLabel>Plan<dd data-plan-period>—</div>
+              <div class=total><dt data-i18n=checkout.totalLabel>Total<dd data-plan-total>—</div>
+            </dl>
+            <button class=button type=button data-checkout-button disabled>
+              <span data-i18n=checkout.continue>Continue to payment</span> <span aria-hidden=true>↗</span>
+            </button>
+            <p class="muted checkout-status-note" role=status aria-live=polite data-checkout-message></p>
+          </aside>
+        </div>
+      </section>
+
+      <section id=panel-security class=account-tab-panel role=tabpanel aria-labelledby=tab-security data-account-panel=security data-panel=security hidden>
+        <div class=panel>
+          <p class=eyebrow>SECURITY</p>
+          <h2>Password & Sessions</h2>
+          <div class=actions style=margin-bottom:1.25rem>
+            <button class="button button-outline button-small" type=button data-logout-all>Revoke all sessions</button>
+          </div>
+          <form class=account-form data-password-form novalidate>
+            <div class=portal-status role=status aria-live=polite data-password-status data-portal-status hidden></div>
+            <div class=field-grid>
+              <div class=field-group><label for=luni-cur-pass>Current password</label><input id=luni-cur-pass class=text-input type=password name=current_password required></div>
+              <div class=field-group><label for=luni-new-pass>New password</label><input id=luni-new-pass class=text-input type=password name=password required minlength=8></div>
+              <div class=field-group><label for=luni-confirm-pass>Confirm password</label><input id=luni-confirm-pass class=text-input type=password name=password_confirmation required minlength=8></div>
+            </div>
+            <div class=actions><button class="button button-outline button-small" type=submit>Update password</button></div>
+          </form>
+        </div>
+      </section>
+
+      <section id=panel-help class=account-tab-panel role=tabpanel aria-labelledby=tab-help data-account-panel=help data-panel=help hidden>
+        <div class=panel style=margin-bottom:1.5rem>
+          <p class=eyebrow data-i18n=account.help.eyebrow>HELP</p>
+          <h2 data-i18n=account.help.heading>How can we help?</h2>
+          <p class=muted data-i18n=account.help.description>Find answers about your LuniVPN account, plans, and connection.</p>
+          <div class=support-search-wrap>
+            <label class=sr-only for=account-help-search data-i18n=support.searchLabel>Search for help articles</label>
+            <div class=search-field>
+              <span class=search-icon aria-hidden=true><svg class=ui-icon viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=1.7 stroke-linecap=round stroke-linejoin=round aria-hidden=true><circle cx=11 cy=11 r=7 /><path d="m20 20-3.8-3.8"/></svg>
+</span>
+              <input id=account-help-search class=search-input type=search placeholder="Search for help articles" data-i18n-placeholder=support.searchPlaceholder>
+            </div>
+          </div>
+          <div class=help-cards>
+              <article class=help-card>
+                <span class=feature-icon aria-hidden=true><picture class=feature-icon-pic aria-hidden=true><source srcset=/assets/play.fdbb7cd4.webp type=image/webp><img src=/assets/play.380c02c3.png alt width=82 height=58 loading=lazy decoding=async></picture>
+</span>
+                <h3 data-i18n=support.categories.0.title>Getting started</h3>
+                <p data-i18n=support.categories.0.description>Set up LuniVPN and get familiar with the basics.</p>
+                <span class=unavailable data-i18n=support.categories.0.unavailable>Articles coming soon</span>
+              </article>
+              <article class=help-card>
+                <span class=feature-icon aria-hidden=true><picture class=feature-icon-pic aria-hidden=true><source srcset=/assets/wifi.b81e25ec.webp type=image/webp><img src=/assets/wifi.7e6907b1.png alt width=84 height=63 loading=lazy decoding=async></picture>
+</span>
+                <h3 data-i18n=support.categories.1.title>Connection</h3>
+                <p data-i18n=support.categories.1.description>Troubleshoot common issues and improve your experience.</p>
+                <span class=unavailable data-i18n=support.categories.1.unavailable>Articles coming soon</span>
+              </article>
+              <article class=help-card data-billing-ui hidden>
+                <span class=feature-icon aria-hidden=true><picture class=feature-icon-pic aria-hidden=true><source srcset=/assets/card.1ac278e4.webp type=image/webp><img src=/assets/card.961fc0cf.png alt width=83 height=64 loading=lazy decoding=async></picture>
+</span>
+                <h3 data-i18n=support.categories.2.title>Account and billing</h3>
+                <p data-i18n=support.categories.2.description>Manage your account, subscription, and payment details.</p>
+                <span class=unavailable data-i18n=support.categories.2.unavailable>Articles coming soon</span>
+              </article>
+              <article class=help-card>
+                <span class=feature-icon aria-hidden=true><picture class=feature-icon-pic aria-hidden=true><source srcset=/assets/headset.771f4f77.webp type=image/webp><img src=/assets/headset.b2186d52.png alt width=81 height=77 loading=lazy decoding=async></picture>
+</span>
+                <h3 data-i18n=support.categories.3.title>Contact support</h3>
+                <p data-i18n=support.categories.3.description>Reach our support team for further help.</p>
+                <span class=unavailable data-i18n=support.categories.3.unavailable>Support contact coming soon</span>
+              </article>
+          </div>
+          <div class="actions help-wishlist-cta">
+            <button class="button button-outline button-small" type=button data-wishlist-open data-i18n=nav.wishlist>
+              Join the wishlist
+            </button>
+          </div>
+        </div>
+
+        <div class=panel>
+          <h3>Contact Support</h3>
+          <form class=account-form data-support-form novalidate>
+            <div class=portal-status role=status aria-live=polite data-support-status data-portal-status hidden></div>
+            <div class=field-group><label for=luni-sup-subj>Support subject</label><input id=luni-sup-subj class=text-input type=text name=subject required minlength=3></div>
+            <div class=field-group><label for=luni-sup-msg>Message</label><textarea id=luni-sup-msg class=text-input name=message rows=3 required minlength=5></textarea></div>
+            <div class=actions><button class="button button-small" type=submit>Send support request</button></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+  </div>
+</section>
+</main>
+    <div class=auth-gate-loader data-auth-gate-loader role=status aria-busy=true aria-label="Loading account">
+      <div class=auth-gate-loader__top><span class=auth-gate-loader__spinner aria-hidden=true></span><span class="auth-gate-loader__bar auth-gate-loader__bar--title"></span></div>
+      <div class=auth-gate-loader__grid>
+        <div class=auth-gate-loader__sidebar><span class="auth-gate-loader__bar auth-gate-loader__bar--wide"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--mid"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--wide"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--mid"></span></div>
+        <div class=auth-gate-loader__main>
+          <div class=auth-gate-loader__card><span class="auth-gate-loader__bar auth-gate-loader__bar--title"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--wide"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--btn"></span></div>
+          <div class=auth-gate-loader__card><span class="auth-gate-loader__bar auth-gate-loader__bar--mid"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--wide"></span><span class="auth-gate-loader__bar auth-gate-loader__bar--mid"></span></div>
+        </div>
+      </div>
+    </div>
+    <footer class=site-footer>
+      <div class="container footer-inner">
+        <a class=brand href=./index.html#home aria-label="LuniVPN home" data-i18n-aria-label=nav.home>
+          <picture class=brand-mark-pic aria-hidden=true>
+            <source srcset=/assets/luni-mark.a36a064a.webp type=image/webp>
+            <img src=/assets/luni-mark.99ba4d85.png alt width=96 height=52 decoding=async>
+          </picture>
+          <span class=brand-wordmark>Luni<span class=brand-vpn>VPN</span></span>
+        </a>
+        <nav class=footer-nav aria-label="Footer navigation" data-i18n-aria-label=nav.footer>
+          <div class=footer-nav-links>
+              <a href=./index.html#the-app data-i18n=nav.the-app>The app</a>
+              <a href=./index.html#why-luni data-i18n=nav.why-luni>Why Luni</a>
+              <a href=./index.html#support data-i18n=nav.support>Support</a>
+            <a href=./login.html data-account-link data-auth-only hidden aria-current=page data-i18n=nav.account>Your account</a>
+            <a href=./login.html data-guest-only data-i18n=nav.login>Log in</a>
+            <a href=./create-account.html data-guest-only data-i18n=nav.createAccount>Create account</a>
+            <a href=./forgot-password.html data-guest-only data-i18n=nav.forgotPassword>Forgot password</a>
+              <a href=./privacy.html data-i18n=nav.privacy>Privacy</a>
+              <a href=./terms.html data-i18n=nav.terms>Terms</a>
+          </div>
+          <div class=footer-nav-actions>
+            <button class="button button-outline button-small" type=button data-wishlist-open data-i18n=nav.wishlist>
+              Join the wishlist
+            </button>
+            <a class="button button-small" href=./index.html#plans>
+              <span data-i18n=nav.cta>Get Luni</span> <span aria-hidden=true>↗</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </footer>
+  </div>
+  <div class=wishlist-backdrop hidden data-wishlist-dialog data-wishlist-url>
+    <div class=wishlist-dialog role=dialog aria-modal=true aria-labelledby=wishlist-dialog-title aria-describedby=wishlist-dialog-desc tabindex=-1 data-wishlist-panel>
+      <div class=wishlist-dialog-head>
+        <h2 id=wishlist-dialog-title data-i18n=wishlist.title>Join the LuniVPN wishlist</h2>
+        <button class=wishlist-close type=button aria-label=Close data-i18n-aria-label=wishlist.close data-wishlist-close>
+          <span aria-hidden=true>×</span>
+        </button>
+      </div>
+      <p id=wishlist-dialog-desc data-i18n=wishlist.description>Open our Telegram bot and press Start to join the list for launch updates.</p>
+      <div class=wishlist-dialog-actions>
+          <p class=demo-notice role=status data-wishlist-unavailable data-i18n=wishlist.unavailable>
+            The wishlist will open soon.
+          </p>
+        <button class="button button-outline" type=button data-wishlist-close data-i18n=wishlist.close>
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+<script defer src="./vpns-runtime.js"></script>
+<script defer src=/assets/account.ddb0c115.js></script>
+
+</body></html>
