@@ -4,9 +4,20 @@ const crypto = require('node:crypto');
 const Handlebars = require('handlebars');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
-const { sources } = require('webpack');
+const { DefinePlugin, sources } = require('webpack');
 const pages = require('./pages');
 const { publicConfig } = require('../src/config/public');
+const locales = require('../src/data/locales.json');
+const { aliases, aliasKeys } = require('../src/data/extra-locales');
+const localizationKeys = [...new Set([...Object.values(aliases), ...Object.values(aliasKeys), 'auth.consentAnd'])];
+const localizationDictionary = Object.fromEntries(Object.entries(locales).map(([language, dictionary]) => [
+  language,
+  Object.fromEntries(localizationKeys.map(key => {
+    const value = dictionary[key] ?? key.split('.').reduce((entry, part) => entry?.[part], dictionary);
+    if (typeof value !== 'string') throw new Error('Missing LuniVPN translation for ' + language + ': ' + key);
+    return [key, value];
+  }))
+]));
 
 const root = path.resolve(__dirname, '..');
 const config = publicConfig();
@@ -72,7 +83,7 @@ function partialFiles(directory) {
   });
 }
 
-function renderPage(page) {
+function renderPage(page, localPreregistration) {
   const handlebars = Handlebars.create();
   const names = new Set();
   handlebars.registerHelper('eq', (a, b) => a === b);
@@ -103,6 +114,7 @@ function renderPage(page) {
   const { urls: assets } = resolveIllustrationAssets();
   const context = {
     ...pageData,
+    localPreregistration,
     metadata,
     site,
     assets,
@@ -148,7 +160,7 @@ class WatchContentPlugin {
 
 const ids = new Set();
 const outputs = new Set();
-const entry = {};
+const entry = { localization: path.join(root, 'src/modules/extra-localization.js') };
 for (const page of pages) {
   for (const key of ['id', 'output', 'template', 'data', 'entry']) {
     if (typeof page[key] !== 'string' || !page[key]) throw new Error('Invalid page ' + key);
@@ -156,7 +168,7 @@ for (const page of pages) {
   if (ids.has(page.id) || outputs.has(page.output)) throw new Error('Duplicate page id or output');
   ids.add(page.id);
   outputs.add(page.output);
-  entry[page.id] = path.join(root, page.entry);
+  entry[page.id] = [path.join(root, page.entry), path.join(root, 'src/styles/language-picker.scss')];
 }
 
 module.exports = {
@@ -182,15 +194,16 @@ module.exports = {
     ]
   },
   plugins: [
+    new DefinePlugin({ __LUNI_EXTRA_DICTIONARY__: JSON.stringify(localizationDictionary) }),
     new MiniCssExtractPlugin({ filename: 'assets/[name].[contenthash:8].css' }),
     ...pages.map(
       (page) =>
-        new HtmlWebpackPlugin({
+        new HtmlWebpackPlugin({ favicon: require.resolve('../src/assets/favicon.ico'),
           filename: page.output,
-          chunks: [page.id],
+          chunks: [page.id, 'localization'],
           inject: 'body',
           cache: false,
-          templateContent: () => renderPage(page),
+          templateContent: ({ compilation }) => renderPage(page, compilation.options.mode === 'development'),
           minify: false
         })
     ),

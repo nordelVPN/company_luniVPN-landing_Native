@@ -93,7 +93,7 @@
   }
 
   .account-form .actions {
-    flex-direction: column;
+    flex-flow: column nowrap;
     align-items: stretch;
   }
 
@@ -101,4 +101,14 @@
     width: 100%;
     justify-content: center;
   }
+}
+
+.account-form .signup-line {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+}
+
+.account-form .signup-line > p {
+  margin: 0;
 }

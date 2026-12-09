@@ -1,5 +1,7 @@
 {
   "en": {
+    "auth.noAccount": "Don't have an account?",
+    "auth.hasAccount": "Already have an account?",
     "language.label": "Language",
     "language.name": "EN",
     "skip": "Skip to content",
@@ -236,6 +238,8 @@
     "plans.quarterly.cta": "Choose a plan to continue."
   },
   "ru": {
+    "auth.noAccount": "Ещё нет аккаунта?",
+    "auth.hasAccount": "Уже есть аккаунт?",
     "language.label": "Язык",
     "language.name": "RU",
     "skip": "Перейти к содержимому",
@@ -472,6 +476,8 @@
     "plans.quarterly.cta": "Выберите тариф, чтобы продолжить."
   },
   "pl": {
+    "auth.noAccount": "Nie masz jeszcze konta?",
+    "auth.hasAccount": "Masz już konto?",
     "language.label": "Język",
     "language.name": "PL",
     "skip": "Przejdź do treści",
@@ -708,6 +714,8 @@
     "plans.quarterly.cta": "Wybierz plan, aby kontynuować."
   },
   "uk": {
+    "auth.noAccount": "Ще немає акаунта?",
+    "auth.hasAccount": "Уже маєте акаунт?",
     "language.label": "Мова",
     "language.name": "UK",
     "skip": "Перейти до вмісту",
@@ -944,6 +952,8 @@
     "plans.quarterly.cta": "Виберіть тариф, щоб продовжити."
   },
   "lt": {
+    "auth.noAccount": "Dar neturi paskyros?",
+    "auth.hasAccount": "Jau turi paskyrą?",
     "language.label": "Kalba",
     "language.name": "LT",
     "skip": "Pereiti prie turinio",
@@ -1180,6 +1190,8 @@
     "plans.quarterly.cta": "Pasirinkite planą, kad tęstumėte."
   },
   "tr": {
+    "auth.noAccount": "Hesabın yok mu?",
+    "auth.hasAccount": "Zaten bir hesabın var mı?",
     "language.label": "Dil",
     "language.name": "TR",
     "skip": "İçeriğe geç",
@@ -1416,6 +1428,8 @@
     "plans.quarterly.cta": "Devam etmek için bir plan seçin."
   },
   "ro": {
+    "auth.noAccount": "Nu ai un cont?",
+    "auth.hasAccount": "Ai deja un cont?",
     "language.label": "Limbă",
     "language.name": "RO",
     "skip": "Sari la conținut",
@@ -1652,6 +1666,8 @@
     "plans.quarterly.cta": "Alege un plan pentru a continua."
   },
   "de": {
+    "auth.noAccount": "Noch kein Konto?",
+    "auth.hasAccount": "Hast du bereits ein Konto?",
     "language.label": "Sprache",
     "language.name": "DE",
     "skip": "Zum Inhalt springen",
@@ -1888,6 +1904,8 @@
     "plans.quarterly.cta": "Wähle einen Tarif, um fortzufahren."
   },
   "sk": {
+    "auth.noAccount": "Ešte nemáš účet?",
+    "auth.hasAccount": "Už máš účet?",
     "language.label": "Jazyk",
     "language.name": "SK",
     "skip": "Preskočiť na obsah",
@@ -2124,6 +2142,8 @@
     "plans.quarterly.cta": "Vyberte si plán a pokračujte."
   },
   "hr": {
+    "auth.noAccount": "Nemaš račun?",
+    "auth.hasAccount": "Već imaš račun?",
     "language.label": "Jezik",
     "language.name": "HR",
     "skip": "Preskoči na sadržaj",
@@ -2360,6 +2380,8 @@
     "plans.quarterly.cta": "Odaberite paket za nastavak."
   },
   "sr": {
+    "auth.noAccount": "Nemaš nalog?",
+    "auth.hasAccount": "Već imaš nalog?",
     "language.label": "Jezik",
     "language.name": "SR",
     "skip": "Preskoči na sadržaj",
@@ -2596,6 +2618,8 @@
     "plans.quarterly.cta": "Izaberite paket za nastavak."
   },
   "bg": {
+    "auth.noAccount": "Нямаш профил?",
+    "auth.hasAccount": "Вече имаш профил?",
     "language.label": "Език",
     "language.name": "BG",
     "skip": "Премини към съдържанието",
@@ -2832,6 +2856,8 @@
     "plans.quarterly.cta": "Изберете план, за да продължите."
   },
   "hu": {
+    "auth.noAccount": "Nincs még fiókod?",
+    "auth.hasAccount": "Már van fiókod?",
     "language.label": "Nyelv",
     "language.name": "HU",
     "skip": "Ugrás a tartalomra",

@@ -21,32 +21,7 @@
             data-i18n="nav.{{id}}"
           >{{label}}</a>
         {{/each}}
-        <a
-          href="./login.html"
-          data-account-link
-          data-auth-only
-          hidden
-          {{#if (eq metadata.pageId 'account')}}aria-current="page"{{/if}}
-          data-i18n="nav.account"
-        >{{site.accountLink.label}}</a>
-        <a
-          href="./login.html"
-          data-guest-only
-          {{#if (eq metadata.pageId 'login')}}aria-current="page"{{/if}}
-          data-i18n="nav.login"
-        >Log in</a>
-        <a
-          href="./create-account.html"
-          data-guest-only
-          {{#if (eq metadata.pageId 'create-account')}}aria-current="page"{{/if}}
-          data-i18n="nav.createAccount"
-        >Create account</a>
-        <a
-          href="./forgot-password.html"
-          data-guest-only
-          {{#if (eq metadata.pageId 'forgot-password')}}aria-current="page"{{/if}}
-          data-i18n="nav.forgotPassword"
-        >Forgot password</a>
+
       </div>
       <div class="site-nav-actions">
         <label class="language">
@@ -61,9 +36,9 @@
             <option value="ru">RU</option>
           </select>
         </label>
-        <button class="button button-outline button-small" type="button" data-wishlist-open data-i18n="nav.wishlist">
-          {{site.wishlist.label}}
-        </button>
+        <a class="button button-outline button-small" href="./login.html" data-guest-only data-i18n="nav.login">Sign in</a>
+<a class="button button-small" href="./create-account.html" data-guest-only data-preregistration-cta data-i18n="nav.createAccount">Create account</a>
+<a href="./account.html" data-account-link data-auth-only data-header-avatar hidden data-i18n-aria-label="nav.account" aria-label="Account" style="align-items:center;justify-content:center;inline-size:2.5rem;block-size:2.5rem;flex:none;border:1px solid currentColor;border-radius:50%;text-decoration:none"><span aria-hidden="true">●</span></a>
         <a
           class="button button-small"
           href="{{#if (eq metadata.pageId 'index')}}{{site.cta.hash}}{{else}}./index.html{{site.cta.hash}}{{/if}}"

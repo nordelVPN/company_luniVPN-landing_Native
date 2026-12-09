@@ -15,15 +15,16 @@
       </div>
       <div class="actions">
         <button class="button" type="submit"><span data-i18n="auth.loginSubmit">Sign in</span> <span aria-hidden="true">↗</span></button>
-        <a class="button button-outline" href="./create-account.html" data-i18n="auth.createAccountLink">Create account</a>
       </div>
       <p class="portal-consent-note">
         <span data-i18n="auth.consentPrefix">By continuing, you agree to our</span>
-        <a href="./terms.html" data-i18n="footer.terms">Terms of Service</a>
+        <a href="./terms.html" data-i18n="terms.heading">Terms of Service</a>
         <span data-i18n="auth.consentAnd">and</span>
-        <a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a>.
+        <a href="./privacy.html" data-i18n="privacy.heading">Privacy Policy</a>.
       </p>
       <p><a class="change-plan-link" href="./forgot-password.html" data-i18n="auth.forgotLink">Forgot password?</a></p>
+      {{> social-auth}}
+      <div class="signup-line"><p><span data-i18n="auth.noAccount">Don't have an account?</span></p><a class="button button-outline" href="./create-account.html" data-i18n="auth.createAccountLink">Create account</a></div>
     </form>
   </div>
 </section>

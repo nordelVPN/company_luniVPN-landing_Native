@@ -7,3 +7,7 @@ build/
 .idea/
 tg-bot/data/
 backups/
+
+# Local app installers and browser extensions
+/releases/
+/production-baseline/releases/

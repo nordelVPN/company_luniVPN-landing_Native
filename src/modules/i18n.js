@@ -1,4 +1,7 @@
 const dictionaries = require('../data/locales.json');
+const enhanceLanguageSelect = require('./language-picker');
+require('./privacy-consent');
+require('./social-auth');
 
 const fallback = 'en';
 const storageKey = 'lunivpn-language';
@@ -14,10 +17,14 @@ function format(template, params) {
 }
 
 function t(key, params) {
-  let value = null;
-  if (owns(dictionaries[language], key)) value = dictionaries[language][key];
-  else if (owns(dictionaries[fallback], key)) value = dictionaries[fallback][key];
-  return value !== null ? format(value, params) : null;
+  const lookup = (dictionary) => {
+    if (owns(dictionary, key)) return dictionary[key];
+    return key.split('.').reduce((entry, part) => (
+      entry && owns(entry, part) ? entry[part] : null
+    ), dictionary);
+  };
+  const value = lookup(dictionaries[language]) ?? lookup(dictionaries[fallback]);
+  return typeof value === 'string' ? format(value, params) : null;
 }
 
 function getLanguage() {
@@ -45,7 +52,20 @@ function translate(root = document) {
   });
 }
 
-function setLanguage(value) {
+function getInitialLanguage() {
+  // Keep the English HTML if the loader already revealed it during a slow startup.
+  if (document.documentElement.hasAttribute?.('data-page-boot-timeout')) return fallback;
+  try {
+    const saved = window.localStorage.getItem(storageKey);
+    if (saved !== null) return owns(dictionaries, saved) ? saved : fallback;
+  } catch {
+    return fallback;
+  }
+  const preferred = window.navigator?.language?.toLowerCase().split('-')[0];
+  return owns(dictionaries, preferred) ? preferred : fallback;
+}
+
+function setLanguage(value, persist = true) {
   language = owns(dictionaries, value) ? value : fallback;
   if (typeof document !== 'undefined') {
     document.documentElement.lang = language;
@@ -54,10 +74,8 @@ function setLanguage(value) {
       select.value = language;
     });
   }
-  try {
-    window.localStorage.setItem(storageKey, language);
-  } catch {
-    /* Storage may be unavailable. */
+  if (persist) {
+    try { window.localStorage.setItem(storageKey, language); } catch { /* Storage may be unavailable. */ }
   }
   if (typeof document !== 'undefined' && typeof window !== 'undefined' && typeof window.CustomEvent === 'function') {
     document.dispatchEvent(new window.CustomEvent('languagechange', { detail: { language } }));
@@ -76,16 +94,11 @@ function initI18n(root = document) {
       option.textContent = dictionaries[code]['language.name'] || code.toUpperCase();
       select.appendChild(option);
     });
+    enhanceLanguageSelect(select);
     select.addEventListener('change', () => setLanguage(select.value));
   });
 
-  let saved = fallback;
-  try {
-    saved = window.localStorage.getItem(storageKey) || fallback;
-  } catch {
-    /* Use default English. */
-  }
-  setLanguage(saved);
+  setLanguage(getInitialLanguage(), false);
 }
 
 module.exports = { t, translate, setLanguage, getLanguage, initI18n };

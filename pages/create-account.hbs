@@ -4,6 +4,7 @@
     <h1 id="register-title" data-i18n="auth.registerTitle">Create account</h1>
     <p class="section-lead" data-i18n="auth.registerLead">Create your LuniVPN account to manage subscriptions and devices.</p>
     <form class="panel account-form" data-portal-register novalidate>
+      {{> social-auth register=true}}
       <div class="portal-status" role="status" aria-live="polite" data-portal-status hidden></div>
       <div class="field-group">
         <label for="luni-reg-name" data-i18n="auth.nameLabel">Display name</label>
@@ -25,15 +26,15 @@
         <input type="checkbox" name="accept_terms" required>
         <span>
           <span data-i18n="auth.termsPrefix">I agree to the</span>
-          <a href="./terms.html" data-i18n="footer.terms">Terms of Service</a>
+          <a href="./terms.html" data-i18n="terms.heading">Terms of Service</a>
           <span data-i18n="auth.consentAnd">and</span>
-          <a href="./privacy.html" data-i18n="footer.privacy">Privacy Policy</a>.
+          <a href="./privacy.html" data-i18n="privacy.heading">Privacy Policy</a>.
         </span>
       </label>
       <div class="actions">
         <button class="button" type="submit"><span data-i18n="auth.registerSubmit">Create account</span> <span aria-hidden="true">↗</span></button>
-        <a class="button button-outline" href="./login.html" data-i18n="auth.signInLink">Sign in</a>
       </div>
+      <div class="signup-line"><p><span data-i18n="auth.hasAccount">Already have an account?</span></p><a class="button button-outline" href="./login.html" data-i18n="auth.signInLink">Sign in</a></div>
     </form>
   </div>
 </section>
