@@ -3039,9 +3039,6 @@ function mountAccountPromo(sdk, root, siteConfig) {
     || !sdk.isAuthenticated() || typeof sdk.promoApi?.apply !== 'function') return;
 
   const doc = section.ownerDocument;
-  const lang = getCurrentSiteLanguage();
-  const ui = getPortalUiMessages(lang);
-  const [title, planLabel, applyLabel, giftLabel, discountLabel, checkoutLabel] = PROMO_LABELS[lang] || PROMO_LABELS.en;
   section.innerHTML = `
     <h3 id="account-promo-heading"></h3>
     <form class="portal-form" novalidate>
@@ -3060,18 +3057,34 @@ function mountAccountPromo(sdk, root, siteConfig) {
       <div class="portal-status" data-portal-status hidden></div>
       <button class="btn" type="button" hidden></button>
     </form>`;
-  section.querySelector('h3').textContent = title;
   const form = section.querySelector('form');
   const codeInput = form.elements.code;
   const planInput = form.elements.plan_code;
   const status = form.querySelector('[data-portal-status]');
   const submit = form.querySelector('[type="submit"]');
   const checkout = form.querySelector('[type="button"]');
-  form.querySelector('label > span').textContent = title;
+  const heading = section.querySelector('h3');
+  const codeLabel = form.querySelector('label > span');
   const planField = form.querySelector('[data-promo-plan]');
-  planField.querySelector('span').textContent = planLabel;
-  submit.textContent = applyLabel;
-  checkout.textContent = checkoutLabel;
+  const planCaption = planField.querySelector('span');
+  let lang;
+  let ui;
+  let giftLabel;
+  let discountLabel;
+  const renderLanguage = () => {
+    lang = getCurrentSiteLanguage();
+    ui = getPortalUiMessages(lang);
+    const [title, planLabel, applyLabel, gift, discount, checkoutLabel] = PROMO_LABELS[lang] || PROMO_LABELS.en;
+    giftLabel = gift;
+    discountLabel = discount;
+    heading.textContent = title;
+    codeLabel.textContent = title;
+    planCaption.textContent = planLabel;
+    submit.textContent = submit.dataset.loading ? ui.loading : applyLabel;
+    checkout.textContent = checkout.dataset.loading ? ui.loading : checkoutLabel;
+  };
+  renderLanguage();
+  doc.addEventListener('languagechange', renderLanguage);
 
   const plans = root.querySelectorAll('[data-account-plan-select] option');
   const paidPlans = Array.from(plans).filter((option) => option.value && option.value !== 'trial');
@@ -3170,7 +3183,7 @@ function mountAccountPromo(sdk, root, siteConfig) {
         planInput.disabled = false;
         busy = false;
       }
-    }, { loadingText: ui.loading });
+    }, { loadingText: ui.loading }).finally(renderLanguage);
   });
 
   checkout.addEventListener('click', () => {
@@ -3198,7 +3211,7 @@ function mountAccountPromo(sdk, root, siteConfig) {
       } finally {
         busy = false;
       }
-    }, { loadingText: ui.loading });
+    }, { loadingText: ui.loading }).finally(renderLanguage);
   });
   section.hidden = false;
 }
