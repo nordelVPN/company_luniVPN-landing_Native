@@ -5,6 +5,7 @@ require('./social-auth');
 
 const fallback = 'en';
 const storageKey = 'lunivpn-language';
+const legacyStorageKey = 'luni-language';
 const owns = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
 const boundSelects = new WeakSet();
 let language = fallback;
@@ -56,13 +57,31 @@ function getInitialLanguage() {
   // Keep the English HTML if the loader already revealed it during a slow startup.
   if (document.documentElement.hasAttribute?.('data-page-boot-timeout')) return fallback;
   try {
-    const saved = window.localStorage.getItem(storageKey);
-    if (saved !== null) return owns(dictionaries, saved) ? saved : fallback;
+    let saved = window.localStorage.getItem(storageKey);
+    const legacy = window.localStorage.getItem(legacyStorageKey);
+    if (legacy !== null) {
+      window.localStorage.removeItem(legacyStorageKey);
+      if (saved === null && owns(dictionaries, legacy)) {
+        saved = legacy;
+        window.localStorage.setItem(storageKey, legacy);
+      }
+    }
+    if (saved !== null) {
+      if (owns(dictionaries, saved)) return saved;
+      window.localStorage.removeItem(storageKey);
+      return fallback;
+    }
   } catch {
     return fallback;
   }
-  const preferred = window.navigator?.language?.toLowerCase().split('-')[0];
-  return owns(dictionaries, preferred) ? preferred : fallback;
+  const candidates = Array.isArray(window.navigator?.languages) && window.navigator.languages.length
+    ? window.navigator.languages
+    : [window.navigator?.language];
+  for (const entry of candidates) {
+    const code = String(entry || '').toLowerCase().split(/[-_]/)[0];
+    if (owns(dictionaries, code)) return code;
+  }
+  return fallback;
 }
 
 function setLanguage(value, persist = true) {
@@ -75,7 +94,10 @@ function setLanguage(value, persist = true) {
     });
   }
   if (persist) {
-    try { window.localStorage.setItem(storageKey, language); } catch { /* Storage may be unavailable. */ }
+    try {
+      window.localStorage.setItem(storageKey, language);
+      window.localStorage.removeItem(legacyStorageKey);
+    } catch { /* Storage may be unavailable. */ }
   }
   if (typeof document !== 'undefined' && typeof window !== 'undefined' && typeof window.CustomEvent === 'function') {
     document.dispatchEvent(new window.CustomEvent('languagechange', { detail: { language } }));
