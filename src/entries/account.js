@@ -14,3 +14,6 @@ initAccountPortal();
 initPortalSdkBridge();
 initHomeWave();
 supportWidget.initSupportWidget({ brandSlug: 'luni' });
+
+require('../modules/account-password-visibility');
+require('../styles/account-password-visibility.scss');
