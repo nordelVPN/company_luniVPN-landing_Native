@@ -22,7 +22,6 @@
 </head>
 <body class="page-{{metadata.pageId}}">
   <div class="page-boot" data-page-boot-screen role="status" aria-live="polite" aria-busy="true" aria-label="Loading"><div class="page-boot__brand" aria-hidden="true">{{> shared/logo}}</div><span class="page-boot__spinner" aria-hidden="true"></span></div>
-  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
   <div class="page-shell" data-page-shell>
     {{> shared/header}}
     <main id="main-content"{{#if (eq metadata.pageId 'account')}} hidden data-auth-gate{{/if}}>{{{body}}}</main>
